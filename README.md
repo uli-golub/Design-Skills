@@ -5,7 +5,7 @@ Two installable agent skills for designing and reviewing websites with Uli's [Fo
 | Skill | When to use it |
 | --- | --- |
 | [library-design](.agents/skills/library-design/SKILL.md) | Find examples in the live catalog, inspect a preview, turn a visual observation into a design decision, then build or critique the requested screen. |
-| [impeccable](.agents/skills/impeccable/SKILL.md) | Run a focused design pass on layout, typography, motion, accessibility or polish. The packaged version routes library-led work to the companion workflow and retains the upstream playbooks and engine launcher. |
+| [impeccable](.agents/skills/impeccable/SKILL.md) | Run a focused design pass on layout, typography, motion, accessibility or polish. For a website design or redesign, the packaged version consults the library and selects a collection by industry and site purpose. |
 
 ## Install for a project
 
@@ -21,7 +21,7 @@ To choose another supported agent interactively, omit `--agent codex`. You can a
 
 > Use library-design to find two Food & Drink references for a hot sauce shop. Inspect their previews, recommend one approach to product hierarchy, and apply it to our product page. Verify that the purchase action still works at phone width.
 
-> Use the photography collection to critique the project index. Find a reference that groups commissions clearly, show me the evidence, and give me the smallest layout change that would help.
+> Design a portfolio for a food photographer who wants art directors to browse past commissions and book a shoot.
 
 ## Library access
 

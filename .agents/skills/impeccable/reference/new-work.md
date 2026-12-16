@@ -1,7 +1,7 @@
 # New visual work
 
 <!-- Modified for Uli's reference library. Upstream Impeccable 4.13.16. -->
-If the user requested Uli's reference library, follow the companion `library-design` workflow for this new surface. Its catalog search, visual inspection, design translation and verification replace the general direction-selection flow below. Use the focused craft playbooks as needed. Resume the general flow below for work without that library.
+When choosing a visual direction for a new or redesigned website, follow the companion `library-design` workflow to select references by industry and site purpose. Use the selected previews to guide layout, typography and imagery. If the user supplied an approved comp, follow the comp workflow. Use the general flow below for other surfaces or when the library has no suitable reference.
 
 Use this flow for a new surface or replacement visual identity. PRODUCT.md owns product truth, DESIGN.md owns durable visual decisions, and a surface brief holds route strategy. Complete [init.md](init.md) first if PRODUCT.md is missing (never for missing DESIGN.md).
 

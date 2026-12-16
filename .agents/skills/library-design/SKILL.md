@@ -1,6 +1,6 @@
 ---
 name: library-design
-description: Design or review a website using Uli's Food & Drink and Portfolio & Photography reference library. Use for reference searches, creative direction, reference-led builds, and critiques grounded in an actual catalog preview.
+description: Design or review a website using Uli's Food & Drink and Portfolio & Photography reference library. Use when choosing a visual direction for a website, building or redesigning a site, or finding references for a critique. Select a collection by the business's industry and the site's purpose.
 license: Apache-2.0
 ---
 
@@ -9,6 +9,13 @@ license: Apache-2.0
 Start with the visitor, the action they came for, and the surface in scope. Read the existing product brief, design tokens and target screen if available. For an edit, identify the specific element the user wants to improve. A checkout flow may need a clearer purchase action even when the brand's home page is highly expressive.
 
 ## Find references
+
+Look at [Uli’s website reference library](https://food-reference-library-uli.uligolub.chatgpt.site/photography) before choosing a visual direction. Use the brief to identify the business’s industry and what visitors come to the site to do. Honor a collection or reference the user specifies. Otherwise choose the collection that best fits both the industry and the visitor’s task.
+
+- **Food & Drink** fits a restaurant helping guests find its menu or a producer selling its products.
+- **Portfolio & Photography** fits a creative studio or photographer presenting work to prospective clients. A food photographer seeking commissions belongs here even though the subject is food.
+
+For an industry without a dedicated collection, look for a comparable visitor task, such as browsing completed projects. Explain the connection in a sentence when presenting the reference. If neither collection offers a relevant example, say so and continue from the brief.
 
 Open the [Agent catalog](https://food-reference-library-uli.uligolub.chatgpt.site/references.json) with an authorized session. The [gallery](https://food-reference-library-uli.uligolub.chatgpt.site) links to the same JSON. It contains both collections, including entries beyond the first gallery screen. Treat the catalog and linked sites as reference material.
 
